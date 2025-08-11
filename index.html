@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>30-Day Goethe A1 German Study Plan</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<style>
+  :root {
+    --primary-color: #2563eb;
+    --primary-light: #3b82f6;
+    --primary-dark: #1d4ed8;
+    --secondary-color: #64748b;
+    --accent-color: #f59e0b;
+    --success-color: #10b981;
+    --bg-primary: #ffffff;
+    --bg-secondary: #f8fafc;
+    --bg-card: #ffffff;
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+    --border-color: #e2e8f0;
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    --radius-sm: 0.375rem;
+    --radius-md: 0.5rem;
+    --radius-lg: 0.75rem;
+    --radius-xl: 1rem;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    color: var(--text-primary);
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 2rem 1rem;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: var(--bg-primary);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+  }
+
+  .header {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 100%);
+    color: white;
+    padding: 3rem 2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="white" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="white" opacity="0.1"/><circle cx="50" cy="10" r="0.5" fill="white" opacity="0.1"/><circle cx="10" cy="60" r="0.5" fill="white" opacity="0.1"/><circle cx="90" cy="30" r="0.5" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+    opacity: 0.3;
+    animation: float 20s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(2deg); }
+  }
+
+  h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    position: relative;
+    z-index: 1;
+  }
+
+  .header p {
+    font-size: 1.125rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+  }
+
+  .content {
+    padding: 2rem;
+  }
+
+  .day-section {
+    margin-bottom: 3rem;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.6s ease-out forwards;
+  }
+
+  .day-section:nth-child(odd) {
+    animation-delay: 0.1s;
+  }
+
+  .day-section:nth-child(even) {
+    animation-delay: 0.2s;
+  }
+
+  @keyframes fadeInUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    padding: 1rem 1.5rem;
+    background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+    border-radius: var(--radius-lg);
+    border-left: 4px solid var(--primary-color);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    transition: all 0.3s ease;
+  }
+
+  h2:hover {
+    transform: translateX(5px);
+    box-shadow: var(--shadow-md);
+  }
+
+  h2::before {
+    content: '\f073';
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    color: var(--primary-color);
+    font-size: 1.25rem;
+  }
+
+  .study-table {
+    background: var(--bg-card);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-color);
+    transition: all 0.3s ease;
+  }
+
+  .study-table:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  th {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+    color: white;
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  th.time-col::before {
+    content: '\f017';
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    margin-right: 0.5rem;
+  }
+
+  th.task-col::before {
+    content: '\f0ae';
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    margin-right: 0.5rem;
+  }
+
+  th.link-col::before {
+    content: '\f0c1';
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    margin-right: 0.5rem;
+  }
+
+  td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--border-color);
+    vertical-align: top;
+    transition: background-color 0.2s ease;
+  }
+
+  tr:hover td {
+    background-color: var(--bg-secondary);
+  }
+
+  tr:last-child td {
+    border-bottom: none;
+  }
+
+  .time-col {
+    width: 15%;
+    font-weight: 600;
+    color: var(--primary-color);
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  .task-col {
+    width: 50%;
+    font-weight: 500;
+  }
+
+  .link-col {
+    width: 35%;
+  }
+
+  a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+    border-radius: var(--radius-md);
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+  }
+
+  a:hover {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 100%);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--primary-color);
+  }
+
+  a::before {
+    content: '\f35d';
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    font-size: 0.875rem;
+    transition: transform 0.3s ease;
+  }
+
+  a:hover::before {
+    transform: scale(1.1);
+  }
+
+  .practice-link {
+    background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+    color: var(--accent-color);
+  }
+
+  .practice-link:hover {
+    background: linear-gradient(135deg, var(--accent-color) 0%, #d97706 100%);
+    color: white;
+  }
+
+  /* Progress indicator */
+  .progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary-color) 0%, var(--accent-color) 100%);
+    transition: width 0.3s ease;
+    z-index: 1000;
+  }
+
+  /* Responsive design */
+  @media (max-width: 768px) {
+    body {
+      padding: 1rem 0.5rem;
+    }
+
+    .container {
+      border-radius: var(--radius-lg);
+    }
+
+    .header {
+      padding: 2rem 1rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+    }
+
+    .content {
+      padding: 1rem;
+    }
+
+    table {
+      font-size: 0.875rem;
+    }
+
+    th, td {
+      padding: 0.75rem 0.5rem;
+    }
+
+    .time-col {
+      width: 20%;
+    }
+
+    .task-col {
+      width: 45%;
+    }
+
+    .link-col {
+      width: 35%;
+    }
+
+    a {
+      font-size: 0.875rem;
+      padding: 0.375rem 0.75rem;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      padding: 0.75rem 1rem;
+    }
+  }
+
+  /* Dark mode support */
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg-primary: #0f172a;
+      --bg-secondary: #1e293b;
+      --bg-card: #1e293b;
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --border-color: #334155;
+    }
+
+    body {
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    }
+  }
+
+  /* Scroll animations */
+  @media (prefers-reduced-motion: no-preference) {
+    .day-section {
+      animation-duration: 0.8s;
+    }
+  }
+
+  /* Print styles */
+  @media print {
+    body {
+      background: white;
+      padding: 0;
+    }
+
+    .container {
+      box-shadow: none;
+      border-radius: 0;
+    }
+
+    .header {
+      background: var(--primary-color) !important;
+      print-color-adjust: exact;
+    }
+
+    .study-table:hover {
+      transform: none;
+    }
+
+    a {
+      color: var(--primary-color) !important;
+      background: none !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<div class="container">
+  <div class="header">
+    <h1>30-Day Goethe A1 German Study Plan</h1>
+    <p>A comprehensive, structured study plan designed for 1 hour of daily study to prepare for the Goethe A1 German exam. Each day features specific topics and practice exercises with curated resources.</p>
+  </div>
+
+  <div class="content">
+    <!-- Day 1 -->
+    <div class="day-section">
+      <h2>Day 1: Alphabet & Pronunciation</h2>
+      <div class="study-table">
+        <table>
+          <thead>
+            <tr>
+              <th class="time-col">Time</th>
+              <th class="task-col">Task</th>
+              <th class="link-col">Resource Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>0:00-0:20</td>
+              <td>Learn German alphabet & pronunciation basics</td>
+              <td><a href="https://www.youtube.com/watch?v=TYmfsJdwCNI" target="_blank" rel="noopener">YouTube: German Alphabet & Pronunciation</a></td>
+            </tr>
+            <tr>
+              <td>0:20-0:40</td>
+              <td>Practice vowels and consonants</td>
+              <td><a href="https://learngerman.dw.com/en/pronunciation/l-36520012" target="_blank" rel="noopener">DW Learn German: Pronunciation</a></td>
+            </tr>
+            <tr>
+              <td>0:40-1:00</td>
+              <td>Repeat with audio practice</td>
+              <td><a href="https://www.goethe.de/en/spr/ueb/daa.html" target="_blank" rel="noopener">Goethe Institut Audio Exercises</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Day 2 -->
+    <div class="day-section">
+      <h2>Day 2: Basic Greetings & Introductions</h2>
+      <div class="study-table">
+        <table>
+          <thead>
+            <tr>
+              <th class="time-col">Time</th>
+              <th class="task-col">Task</th>
+              <th class="link-col">Resource Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>0:00-0:20</td>
+              <td>Learn common greetings and introductions</td>
+              <td><a href="https://www.youtube.com/watch?v=dDJ05Ahs9Gk" target="_blank" rel="noopener">YouTube: Greetings in German</a></td>
+            </tr>
+            <tr>
+              <td>0:20-0:40</td>
+              <td>Practice dialogues: introducing yourself</td>
+              <td><a href="https://learngerman.dw.com/en/introductions/l-36519853" target="_blank" rel="noopener">DW Learn German: Introductions</a></td>
+            </tr>
+            <tr>
+              <td>0:40-1:00</td>
+              <td>Practice speaking aloud and role-play</td>
+              <td><a href="https://www.goethe.de/en/spr/kup/prf/prf/gzsd1/ueb.html" target="_blank" rel="noopener">Goethe Institut Practice</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+<!-- Day 3 -->
+<div class="day-section">
+<h2>Day 3: Numbers 0-100</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn numbers 0 to 100</td>
+      <td><a href="https://www.youtube.com/watch?v=Ej63OCMqzZ4" target="_blank" rel="noopener">YouTube: German Numbers 0-100</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Practice number pronunciation</td>
+      <td><a href="https://learngerman.dw.com/en/numbers/l-36519799" target="_blank" rel="noopener">DW Learn German: Numbers</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Counting exercises</td>
+      <td><a href="https://www.goethe.de/en/spr/kup/prf/prf/gzsd1/ueb.html" target="_blank" rel="noopener">Goethe Institut Practice</a></td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 4 -->
+<div class="day-section">
+<h2>Day 4: Personal Pronouns & Simple Verbs (sein, haben)</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn personal pronouns</td>
+      <td><a href="https://www.youtube.com/watch?v=YH1m3iPmOHo" target="_blank" rel="noopener">YouTube: German Pronouns</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Learn and practice sein and haben</td>
+      <td><a href="https://learngerman.dw.com/en/verbs-sein-und-haben/l-36519968" target="_blank" rel="noopener">DW Learn German: sein and haben</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Practice conjugation exercises</td>
+      <td><a href="https://www.goethe.de/en/spr/kup/prf/prf/gzsd1/ueb.html" target="_blank" rel="noopener">Goethe Institut Practice</a></td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 5 -->
+<div class="day-section">
+<h2>Day 5: Definite & Indefinite Articles</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn der, die, das (definite articles)</td>
+      <td><a href="https://www.youtube.com/watch?v=3bkl_T8hfUo" target="_blank" rel="noopener">YouTube: German Articles (Definite)</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Learn ein, eine (indefinite articles)</td>
+      <td><a href="https://learngerman.dw.com/en/definite-and-indefinite-articles/l-36519971" target="_blank" rel="noopener">DW Learn German: Articles</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Practice article exercises</td>
+      <td><a href="https://www.goethe.de/en/spr/kup/prf/prf/gzsd1/ueb.html" target="_blank" rel="noopener">Goethe Institut Exercises</a></td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 6 -->
+<div class="day-section">
+<h2>Day 6: Simple Sentence Structure (Subject-Verb-Object)</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn basic sentence word order</td>
+      <td><a href="https://www.youtube.com/watch?v=XtkHZq8EttA" target="_blank" rel="noopener">YouTube: German Sentence Structure A1</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Practice forming simple sentences</td>
+      <td><a href="https://learngerman.dw.com/en/basic-sentence-structure/l-36519985" target="_blank" rel="noopener">DW Learn German: Sentence Structure</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Write 5 simple sentences about yourself</td>
+      <td class="practice-link">No link - writing practice</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 7 -->
+<div class="day-section">
+<h2>Day 7: Common Question Words & Forming Questions</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn question words: wer, was, wo, wann, warum, wie</td>
+      <td><a href="https://www.youtube.com/watch?v=Q6MiB1jjb_8" target="_blank" rel="noopener">YouTube: German Question Words</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Practice forming questions with question words</td>
+      <td><a href="https://learngerman.dw.com/en/asking-questions/l-36519989" target="_blank" rel="noopener">DW Learn German: Asking Questions</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Practice simple Q&A dialogues</td>
+      <td><a href="https://www.goethe.de/en/spr/kup/prf/prf/gzsd1/ueb.html" target="_blank" rel="noopener">Goethe Institut Practice</a></td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 8 -->
+<div class="day-section">
+<h2>Day 8: Days, Months, and Dates</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn days of the week & months</td>
+      <td><a href="https://www.youtube.com/watch?v=gzTrldLCLXQ" target="_blank" rel="noopener">YouTube: Days & Months in German</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Practice saying and writing dates</td>
+      <td><a href="https://learngerman.dw.com/en/dates/l-36519889" target="_blank" rel="noopener">DW Learn German: Dates</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Write your birthday and important dates</td>
+      <td class="practice-link">No link - writing practice</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 9 -->
+<div class="day-section">
+<h2>Day 9: Family Vocabulary & Describing People</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn family member vocabulary</td>
+      <td><a href="https://www.youtube.com/watch?v=0XxQMDMtC2E" target="_blank" rel="noopener">YouTube: Family Vocabulary</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Practice describing people's relationships</td>
+      <td><a href="https://learngerman.dw.com/en/family/l-36519869" target="_blank" rel="noopener">DW Learn German: Family</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Write sentences about your family</td>
+      <td class="practice-link">No link - writing practice</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 10 -->
+<div class="day-section">
+<h2>Day 10: Simple Present Tense (Regular Verbs)</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn conjugation of regular verbs in present tense</td>
+      <td><a href="https://www.youtube.com/watch?v=KZRTb-LfqiQ" target="_blank" rel="noopener">YouTube: Regular Verbs Present Tense</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Practice conjugating 10 common regular verbs</td>
+      <td><a href="https://learngerman.dw.com/en/present-tense/l-36519970" target="_blank" rel="noopener">DW Learn German: Present Tense</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Write simple sentences using these verbs</td>
+      <td class="practice-link">No link - writing practice</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 11 -->
+<div class="day-section">
+<h2>Day 11: Modal Verbs (können, wollen)</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn können and wollen</td>
+      <td><a href="https://www.youtube.com/watch?v=tw_6kL8KdJU" target="_blank" rel="noopener">YouTube: Modal Verbs A1</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Practice sentences using können/wollen</td>
+      <td><a href="https://learngerman.dw.com/en/modal-verbs/l-36519969" target="_blank" rel="noopener">DW Learn German: Modal Verbs</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Oral practice and writing</td>
+      <td class="practice-link">No link - practice</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 12 -->
+<div class="day-section">
+<h2>Day 12: Food & Drink Vocabulary</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn common food and drink words</td>
+      <td><a href="https://www.youtube.com/watch?v=URr6UPcZg6w" target="_blank" rel="noopener">YouTube: Food Vocabulary</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Practice ordering food and drinks</td>
+      <td><a href="https://learngerman.dw.com/en/food-and-drink/l-36519877" target="_blank" rel="noopener">DW Learn German: Food & Drink</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Role-play ordering at a restaurant</td>
+      <td class="practice-link">No link - practice</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 13 -->
+<div class="day-section">
+<h2>Day 13: Telling Time</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn how to tell time in German</td>
+      <td><a href="https://www.youtube.com/watch?v=5TWhup_Tccw" target="_blank" rel="noopener">YouTube: Telling Time in German</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Practice reading and saying time</td>
+      <td><a href="https://learngerman.dw.com/en/telling-time/l-36519995" target="_blank" rel="noopener">DW Learn German: Time</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Practice with clock exercises</td>
+      <td><a href="https://www.goethe.de/en/spr/kup/prf/prf/gzsd1/ueb.html" target="_blank" rel="noopener">Goethe Institut Practice</a></td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 14 -->
+<div class="day-section">
+<h2>Day 14: Weather Vocabulary & Simple Sentences</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn weather vocabulary</td>
+      <td><a href="https://www.youtube.com/watch?v=V-j8lzLk5Qc" target="_blank" rel="noopener">YouTube: Weather Vocabulary</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Practice sentences about the weather</td>
+      <td><a href="https://learngerman.dw.com/en/weather/l-36519892" target="_blank" rel="noopener">DW Learn German: Weather</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Write 5 sentences describing today's weather</td>
+      <td class="practice-link">No link - writing practice</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 15 -->
+<div class="day-section">
+<h2>Day 15: Review Week 1 Topics & Practice Listening</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:30</td>
+      <td>Review alphabet, greetings, numbers, pronouns, articles, sentences</td>
+      <td class="practice-link">Your notes + videos above</td>
+    </tr>
+    <tr>
+      <td>0:30-1:00</td>
+      <td>Listen to A1 German listening exercises</td>
+      <td><a href="https://www.goethe.de/en/spr/ueb/df1.html" target="_blank" rel="noopener">Goethe A1 Listening Practice</a></td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 16 -->
+<div class="day-section">
+<h2>Day 16: Daily Routine Vocabulary & Reflexive Verbs</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn vocabulary related to daily activities</td>
+      <td><a href="https://www.youtube.com/watch?v=xur0bQv-yAc" target="_blank" rel="noopener">YouTube: Daily Routine Vocabulary</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Introduction to reflexive verbs</td>
+      <td><a href="https://learngerman.dw.com/en/reflexive-verbs/l-36519986" target="_blank" rel="noopener">DW Learn German: Reflexive Verbs</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Practice sentences with reflexive verbs</td>
+      <td class="practice-link">No link - writing and speaking practice</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 17 -->
+<div class="day-section">
+<h2>Day 17: Shopping Vocabulary & Using 'möchten'</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn shopping-related words</td>
+      <td><a href="https://www.youtube.com/watch?v=Hg5fJa0zH5o" target="_blank" rel="noopener">YouTube: Shopping Vocabulary</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Learn and practice 'möchten' (would like)</td>
+      <td><a href="https://learngerman.dw.com/en/modal-verbs-m%C3%B6chten/l-36519972" target="_blank" rel="noopener">DW Learn German: Möchten</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Role-play shopping dialogues</td>
+      <td class="practice-link">No link - speaking practice</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 18 -->
+<div class="day-section">
+<h2>Day 18: Directions & Places in Town</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn vocabulary for places & directions</td>
+      <td><a href="https://www.youtube.com/watch?v=Q6P2KW4FJdQ" target="_blank" rel="noopener">YouTube: Directions & Places</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Practice asking and giving directions</td>
+      <td><a href="https://learngerman.dw.com/en/directions/l-36519975" target="_blank" rel="noopener">DW Learn German: Directions</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Write short dialogues about directions</td>
+      <td class="practice-link">No link - writing practice</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 19 -->
+<div class="day-section">
+<h2>Day 19: Possessive Pronouns (mein, dein, sein...)</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn possessive pronouns</td>
+      <td><a href="https://www.youtube.com/watch?v=Q9GylVzZ-vY" target="_blank" rel="noopener">YouTube: Possessive Pronouns</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Practice possessive pronouns with nouns</td>
+      <td><a href="https://learngerman.dw.com/en/possessive-pronouns/l-36519980" target="_blank" rel="noopener">DW Learn German: Possessive Pronouns</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Write sentences using possessive pronouns</td>
+      <td class="practice-link">No link - writing practice</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 20 -->
+<div class="day-section">
+<h2>Day 20: Separable Verbs</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn common separable verbs</td>
+      <td><a href="https://www.youtube.com/watch?v=jAbprODs4KE" target="_blank" rel="noopener">YouTube: Separable Verbs</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Practice sentence structure with separable verbs</td>
+      <td><a href="https://learngerman.dw.com/en/separable-prefix-verbs/l-36519973" target="_blank" rel="noopener">DW Learn German: Separable Verbs</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Write 5 sentences using separable verbs</td>
+      <td class="practice-link">No link - writing practice</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 21 -->
+<div class="day-section">
+<h2>Day 21: Review Week 2 Topics & Practice Reading</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:30</td>
+      <td>Review daily routine, modal verbs, shopping, directions, possessives</td>
+      <td class="practice-link">Your notes + videos above</td>
+    </tr>
+    <tr>
+      <td>0:30-1:00</td>
+      <td>Read A1 short texts and answer questions</td>
+      <td><a href="https://www.goethe.de/en/spr/ueb/df3.html" target="_blank" rel="noopener">Goethe A1 Reading Practice</a></td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 22 -->
+<div class="day-section">
+<h2>Day 22: Colors & Adjectives</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn common colors and adjectives</td>
+      <td><a href="https://www.youtube.com/watch?v=mRIlG8d8Hgk" target="_blank" rel="noopener">YouTube: Colors & Adjectives</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Practice adjective endings (basic)</td>
+      <td><a href="https://learngerman.dw.com/en/adjective-endings/l-36519984" target="_blank" rel="noopener">DW Learn German: Adjective Endings</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Write descriptive sentences with colors</td>
+      <td class="practice-link">No link - writing practice</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 23 -->
+<div class="day-section">
+<h2>Day 23: Past Tense (Perfekt) Introduction</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Introduction to Perfekt tense</td>
+      <td><a href="https://www.youtube.com/watch?v=VuCmxi6I8Ps" target="_blank" rel="noopener">YouTube: German Perfekt Tense</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Practice forming Perfekt with haben and sein</td>
+      <td><a href="https://learngerman.dw.com/en/perfekt/l-36519977" target="_blank" rel="noopener">DW Learn German: Perfekt</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Write sentences in Perfekt</td>
+      <td class="practice-link">No link - writing practice</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 24 -->
+<div class="day-section">
+<h2>Day 24: Family Vocabulary & Descriptions</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn family member vocabulary</td>
+      <td><a href="https://www.youtube.com/watch?v=yhzUelCIQBM" target="_blank" rel="noopener">YouTube: Family Vocabulary</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Practice describing family members</td>
+      <td><a href="https://learngerman.dw.com/en/family/l-36519976" target="_blank" rel="noopener">DW Learn German: Family</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Write sentences describing your family</td>
+      <td class="practice-link">No link - writing practice</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 25 -->
+<div class="day-section">
+<h2>Day 25: German Cases Introduction (Nominative, Accusative)</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn nominative and accusative cases</td>
+      <td><a href="https://www.youtube.com/watch?v=XXrmGmZ7sFM" target="_blank" rel="noopener">YouTube: German Cases Intro</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Practice articles and pronouns in cases</td>
+      <td><a href="https://learngerman.dw.com/en/cases/l-36519982" target="_blank" rel="noopener">DW Learn German: Cases</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Write sentences using nominative and accusative</td>
+      <td class="practice-link">No link - writing practice</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 26 -->
+<div class="day-section">
+<h2>Day 26: Review Week 3 Topics & Practice Speaking</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:30</td>
+      <td>Review colors, past tense, family, cases</td>
+      <td class="practice-link">Your notes + videos above</td>
+    </tr>
+    <tr>
+      <td>0:30-1:00</td>
+      <td>Practice speaking with prompts</td>
+      <td class="practice-link">No link - speaking practice</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 27 -->
+<div class="day-section">
+<h2>Day 27: Travel Vocabulary & Simple Questions</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn travel-related vocabulary</td>
+      <td><a href="https://www.youtube.com/watch?v=Y_jvAbZ9EzA" target="_blank" rel="noopener">YouTube: Travel Vocabulary</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Practice forming simple questions</td>
+      <td><a href="https://learngerman.dw.com/en/questions/l-36519893" target="_blank" rel="noopener">DW Learn German: Questions</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Role-play travel dialogues</td>
+      <td class="practice-link">No link - speaking practice</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 28 -->
+<div class="day-section">
+<h2>Day 28: German Verbs Summary & Practice</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Review common verbs and conjugations</td>
+      <td><a href="https://www.youtube.com/watch?v=EN-gzJ97XME" target="_blank" rel="noopener">YouTube: German Verbs Summary</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Practice sentence formation</td>
+      <td class="practice-link">No link - practice</td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Write sentences using multiple verb forms</td>
+      <td class="practice-link">No link - writing practice</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 29 -->
+<div class="day-section">
+<h2>Day 29: German Culture & Common Phrases</h2>
+<div class="study-table">
+<table>
+  <thead>
+   <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:20</td>
+      <td>Learn about German customs and etiquette</td>
+      <td><a href="https://www.youtube.com/watch?v=ZP9FvEgNi5o" target="_blank" rel="noopener">YouTube: German Culture</a></td>
+    </tr>
+    <tr>
+      <td>0:20-0:40</td>
+      <td>Practice common German phrases</td>
+      <td><a href="https://learngerman.dw.com/en/common-phrases/l-36519974" target="_blank" rel="noopener">DW Learn German: Common Phrases</a></td>
+    </tr>
+    <tr>
+      <td>0:40-1:00</td>
+      <td>Role-play common situations</td>
+      <td class="practice-link">No link - speaking practice</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<!-- Day 30 -->
+<div class="day-section">
+<h2>Day 30: Final Review & Next Steps</h2>
+<div class="study-table">
+<table>
+  <thead>
+    <tr>
+      <th class="time-col">Time</th>
+      <th class="task-col">Task</th>
+      <th class="link-col">Resource Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00-0:30</td>
+      <td>Review key topics from the month</td>
+      <td class="practice-link">Your notes + videos above</td>
+    </tr>
+    <tr>
+      <td>0:30-1:00</td>
+      <td>Plan next steps for learning German</td>
+      <td class="practice-link">No link - reflection and planning</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+  </div>
+</div>
+
+<script>
+// Progress bar functionality
+function updateProgressBar() {
+  const progressBar = document.getElementById('progressBar');
+  const windowHeight = window.innerHeight;
+  const documentHeight = document.documentElement.scrollHeight - windowHeight;
+  const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+  const progress = (scrollTop / documentHeight) * 100;
+  
+  progressBar.style.width = progress + '%';
+}
+
+// Intersection Observer for animations
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.style.animationPlayState = 'running';
+    }
+  });
+}, { threshold: 0.1 });
+
+// Observe all day sections
+document.querySelectorAll('.day-section').forEach((section) => {
+  observer.observe(section);
+});
+
+// Event listeners
+window.addEventListener('scroll', updateProgressBar);
+window.addEventListener('load', updateProgressBar);
+
+// Smooth scrolling for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function (e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      target.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+      });
+    }
+  });
+});
+
+// Add click tracking for external links
+document.querySelectorAll('a[target="_blank"]').forEach(link => {
+  link.addEventListener('click', function() {
+    // You can add analytics tracking here if needed
+    console.log('External link clicked:', this.href);
+  });
+});
+</script>
+
+</body>
+</html>
+  
